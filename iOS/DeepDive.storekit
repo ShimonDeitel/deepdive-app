@@ -1,0 +1,40 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "DEEPDIVE_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : true,
+      "internalID" : "deepdive_pro_unlock_id",
+      "localizations" : [
+        {
+          "description" : "Unlock custom mastery milestones, topic color coding, a monthly report card and archiving for old topics. One-time purchase.",
+          "displayName" : "DeepDive Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "deepdive_pro_unlock",
+      "referenceName" : "DeepDive Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
